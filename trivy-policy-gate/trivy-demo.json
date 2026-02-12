@@ -1,0 +1,24 @@
+[
+  {
+    "Target": "demo",
+    "Type": "demo",
+    "Vulnerabilities": [
+      {
+        "VulnerabilityID": "CVE-2099-0001",
+        "Severity": "CRITICAL",
+        "PkgName": "Newtonsoft.Json",
+        "InstalledVersion": "13.0.1",
+        "FixedVersion": "13.0.3",
+        "Title": "Demo critical vuln"
+      },
+      {
+        "VulnerabilityID": "CVE-2099-0002",
+        "Severity": "HIGH",
+        "PkgName": "YamlDotNet",
+        "InstalledVersion": "13.7.1",
+        "FixedVersion": "13.7.2",
+        "Title": "Demo high vuln"
+      }
+    ]
+  }
+]

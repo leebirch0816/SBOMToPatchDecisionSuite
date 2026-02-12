@@ -1,0 +1,14 @@
+[
+  {
+    "id": "CVE-2021-44228",
+    "text": "Log4Shell (CVE-2021-44228): upgrade log4j to 2.17.1+ and remove vulnerable classpath usage."
+  },
+  {
+    "id": "POLICY-CRITICAL",
+    "text": "Policy: Critical vulnerabilities must be patched within 7 days unless an approved exception with expiry is recorded."
+  },
+  {
+    "id": "SOP-EXCEPTION",
+    "text": "Exception SOP: include business justification, compensating controls, and an expiry date; review weekly."
+  }
+]

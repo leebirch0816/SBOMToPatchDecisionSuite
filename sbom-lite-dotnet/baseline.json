@@ -1,0 +1,11 @@
+{
+  "schema": "sbom-lite",
+  "generatedAt": "2026-02-06T08:59:21.9131009+00:00",
+  "packages": [
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.4",
+      "tfm": "net9.0"
+    }
+  ]
+}

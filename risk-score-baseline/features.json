@@ -1,0 +1,14 @@
+[
+  {
+    "package": "A",
+    "cvss": 9.8,
+    "transitive_depth": 3,
+    "maintainer_activity": 0.2
+  },
+  {
+    "package": "B",
+    "cvss": 7.5,
+    "transitive_depth": 1,
+    "maintainer_activity": 0.8
+  }
+]
